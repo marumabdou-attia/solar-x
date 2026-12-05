@@ -1,5 +1,3 @@
-# Plots the results from data.csv for your report
-# pip install pandas matplotlib numpy
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
