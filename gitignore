@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated while running the project
+data.csv
+history.csv
+results.png
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

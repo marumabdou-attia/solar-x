@@ -1,0 +1,7 @@
+streamlit>=1.50
+pyserial
+numpy
+pandas
+scikit-learn
+matplotlib
+plotly
